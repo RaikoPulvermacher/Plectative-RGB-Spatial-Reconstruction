@@ -3,8 +3,13 @@
 
 Diese Zusammenstellung entstand beim Vergleich des bereits entwickelten Prototyps mit verwandter Forschung. Die Suche ist nicht systematisch vollständig und begründet keinen Neuheitsnachweis. Die Recherche zu pleccativen Rechenregeln erfolgte bereits zur Implementierung.
 
-## Physikalische Ausgangsarbeit
-- Pulvermacher, Destiny Rai-Ko: *Lokale Struktur von Raum, Gravitation, Zeit und Materie*. Erweiterte Gesamtausgabe 16.12.2026. Insbesondere S. 12–14 (lokale Spuren), S. 23 (Raum als abgeleitete Struktur), S. 31–32 (Doppelmarker), S. 41–48 (Entstehung, Ausbreitung, Absorption). [Forschungsrepository](https://github.com/RaikoPulvermacher/Lokale-Struktur-Raum-Gravitation-Zeit-Materie). DOI der Basisausgabe vom 03.11.2026: [10.5281/zenodo.18757232](https://doi.org/10.5281/zenodo.18757232).
+## Forschungsgrundlagen und Lizenz
+- Pulvermacher, Raiko (2026): *Tensor der Realitäten (TdR): Fundament der Natur – Eine Bottom-Up-Beschreibung der Realität*, v1.04. Working Paper. Zenodo, [Tensor der Realitäten (TdR)](https://doi.org/10.5281/zenodo.18727529) (DOI: 10.5281/zenodo.18727529). [GitHub](https://github.com/RaikoPulvermacher/Tensor-Realit-ten). Übergeordnete konzeptionelle Grundlage dieser Weiterentwicklung.
+- Pulvermacher, Raiko (2026): [Tensor-Sim v1.17.1](https://doi.org/10.5281/zenodo.18301082). Forschungssoftware, Zenodo, 19.01.2026. DOI: 10.5281/zenodo.18301082. Verwandtes Forschungswerkzeug; kein übernommener Programmcode.
+- Pulvermacher, Destiny Rai-Ko (2026): *Lokale Struktur von Raum, Gravitation, Zeit und Materie*. Erweiterte Gesamtausgabe 16.12.2026. Insbesondere S. 12–14 (lokale Spuren), S. 23 (Raum als abgeleitete Struktur), S. 31–32 (Doppelmarker), S. 41–48 (Entstehung, Ausbreitung, Absorption). [Lokale Struktur von Raum, Gravitation, Zeit und Materie](https://github.com/RaikoPulvermacher/Lokale-Struktur-Raum-Gravitation-Zeit-Materie). Noch nicht separat veröffentlicht; ausschließlich GitHub-Link, keine eigene DOI.
+- Pulvermacher, Raiko (2026): *Pulvermacher Open Research License*, [PORL v1.0](https://doi.org/10.5281/zenodo.18757232). DOI: 10.5281/zenodo.18757232. [Originalrepository](https://github.com/RaikoPulvermacher/PORL). Diese DOI gehört zur Lizenz, nicht zur lokalen physikalischen Ausgangsarbeit.
+
+Die DOI-Angaben stammen aus der von der Urheberin am 17.12.2026 vorgelegten Publikationsübersicht.
 
 ## Pleccative numbers / zyklische Rechenstruktur
 - MathBeast, im Forschungsdialog gezeigter Social-Media-Screenshot, Dezember 2026. Quelle der sichtbaren Rechenregel ▼ · ▼ = ω. Die Originalgrafik wird nicht erneut veröffentlicht.

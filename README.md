@@ -12,6 +12,24 @@ Das Projekt verbindet eine dreigliedrige plektative Rechenstruktur mit RGB-codie
 
 This project explores a three-channel algebra for observer provenance, local observation overlap, event markers and disagreement detection. The current prototype fuses symbolic observations and adjacency relations, not metric 3D geometry. The 3D test world is used only for synthetic data generation and visualization.
 
+## Working Papers / Preprints
+
+| Sprache / Language | Manuskript / Manuscript |
+|---|---|
+| Deutsch | [Plektative RGB-Informationsfusion – Working Paper v0.1.0 (PDF, 12 Seiten)](papers/Plektative_RGB_Informationsfusion_Working_Paper_DE.pdf) |
+| English | [Plectative RGB Information Fusion – Working Paper v0.1.0 (PDF, 12 pages)](papers/Plectative_RGB_Information_Fusion_Working_Paper_EN.pdf) |
+
+Beide Fassungen enthalten Abstract, Vorwort, Entstehungsgeschichte, mathematische Grundlagen, Versuchsaufbau, Ergebnisse, Diskussion, Reproduzierbarkeit und 20 Quellen. Nicht begutachtet; eigene DOI noch nicht vergeben. / Both versions include the abstract, preface, development history, mathematical foundations, experimental design, results, discussion, reproducibility and 20 references. Not peer-reviewed; no DOI for this manuscript yet.
+
+## Forschungsgrundlage / Research lineage
+
+- **Übergeordnetes Forschungsprogramm / Overarching research programme:** [Tensor der Realitäten (TdR)](https://doi.org/10.5281/zenodo.18727529), Working Paper v1.04, DOI: 10.5281/zenodo.18727529 ([GitHub](https://github.com/RaikoPulvermacher/Tensor-Realit-ten)).
+- **Lokale physikalische Ausgangsarbeit / Local physical foundation:** [Lokale Struktur von Raum, Gravitation, Zeit und Materie](https://github.com/RaikoPulvermacher/Lokale-Struktur-Raum-Gravitation-Zeit-Materie), erweiterte Gesamtausgabe / extended compilation, 16.12.2026. Nur GitHub; noch keine eigene DOI / GitHub only; no separate DOI.
+- **Verwandtes Forschungswerkzeug / Related research tool:** [Tensor-Sim v1.17.1](https://doi.org/10.5281/zenodo.18301082), DOI: 10.5281/zenodo.18301082. Eigenständige Implementierung hier; kein Tensor-Sim-Code übernommen / Independent implementation; no Tensor-Sim code reused.
+- **Lizenz / Licence:** [PORL v1.0](https://doi.org/10.5281/zenodo.18757232), DOI: 10.5281/zenodo.18757232.
+
+Das vorliegende Projekt ist eine methodische Weiterentwicklung des TdR-Forschungsprogramms. / This project is a methodological development within the TdR research programme.
+
 ## Dokumentation / Documentation
 
 - [Entstehungsgeschichte und Forschungsprotokoll (DE)](research/Entstehungsgeschichte_2026-12-17.md) — chronological development from the initial screenshot to simulation and literature review.
