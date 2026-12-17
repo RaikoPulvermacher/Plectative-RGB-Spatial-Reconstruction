@@ -1,0 +1,146 @@
+[
+  {
+    "marker": "M000",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 0.110113973,
+    "partner_lokal_gesetzt": 0.212659629,
+    "R_lokal_quittung": 0.550593949,
+    "quittiert": true
+  },
+  {
+    "marker": "M000",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 0.110113973,
+    "partner_lokal_gesetzt": 0.180540048,
+    "R_lokal_quittung": 0.436081047,
+    "quittiert": true
+  },
+  {
+    "marker": "M001",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 0.760113515,
+    "partner_lokal_gesetzt": 0.946081394,
+    "R_lokal_quittung": 1.101034899,
+    "quittiert": true
+  },
+  {
+    "marker": "M001",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 0.760113515,
+    "partner_lokal_gesetzt": 0.973514615,
+    "R_lokal_quittung": 1.290661674,
+    "quittiert": true
+  },
+  {
+    "marker": "M002",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 1.410113057,
+    "partner_lokal_gesetzt": 1.570564294,
+    "R_lokal_quittung": 1.889225732,
+    "quittiert": true
+  },
+  {
+    "marker": "M002",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 1.410113057,
+    "partner_lokal_gesetzt": 1.561419128,
+    "R_lokal_quittung": 1.627810935,
+    "quittiert": true
+  },
+  {
+    "marker": "M003",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 2.060112599,
+    "partner_lokal_gesetzt": 2.10868847,
+    "R_lokal_quittung": 2.213703998,
+    "quittiert": true
+  },
+  {
+    "marker": "M003",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 2.060112599,
+    "partner_lokal_gesetzt": 2.117652901,
+    "R_lokal_quittung": 2.436735338,
+    "quittiert": true
+  },
+  {
+    "marker": "M004",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 2.710112141,
+    "partner_lokal_gesetzt": 3.04284626,
+    "R_lokal_quittung": 3.22922162,
+    "quittiert": true
+  },
+  {
+    "marker": "M004",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 2.710112141,
+    "partner_lokal_gesetzt": 2.802149022,
+    "R_lokal_quittung": 3.134879305,
+    "quittiert": true
+  },
+  {
+    "marker": "M005",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 3.360111683,
+    "partner_lokal_gesetzt": 3.663721598,
+    "R_lokal_quittung": 3.830082401,
+    "quittiert": true
+  },
+  {
+    "marker": "M005",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 3.360111683,
+    "partner_lokal_gesetzt": 3.440772051,
+    "R_lokal_quittung": 3.663187195,
+    "quittiert": true
+  },
+  {
+    "marker": "M006",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 4.010111225,
+    "partner_lokal_gesetzt": 4.201267033,
+    "R_lokal_quittung": 4.294517284,
+    "quittiert": true
+  },
+  {
+    "marker": "M006",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 4.010111225,
+    "partner_lokal_gesetzt": 4.088167677,
+    "R_lokal_quittung": 4.28735265,
+    "quittiert": true
+  },
+  {
+    "marker": "M007",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 4.660110767,
+    "partner_lokal_gesetzt": 4.768151003,
+    "R_lokal_quittung": 4.801967455,
+    "quittiert": true
+  },
+  {
+    "marker": "M007",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 4.660110767,
+    "partner_lokal_gesetzt": 4.799950958,
+    "R_lokal_quittung": 4.915334132,
+    "quittiert": true
+  }
+]

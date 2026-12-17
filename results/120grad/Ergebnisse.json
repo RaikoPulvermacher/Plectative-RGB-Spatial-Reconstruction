@@ -1,0 +1,79 @@
+{
+  "aufbau": "120grad",
+  "falschangaben_anteil_G": 0.08,
+  "zuordnung": {
+    "R": "ω",
+    "G": "▼",
+    "B": "+"
+  },
+  "tests": {
+    "zyklus": "bestanden",
+    "umgekehrte_Ankunftsreihenfolge": "bestanden",
+    "identische_Duplikate": "bestanden",
+    "fehlende_Markerquittung": "erkannt"
+  },
+  "paketankunft": [
+    "M000/B",
+    "M000/R",
+    "M000/G",
+    "M001/R",
+    "M001/B",
+    "M001/G"
+  ],
+  "markerstatistiken": [
+    {
+      "marker": "M000",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 99.75,
+      "mehrfach_prozent": 42.667,
+      "farbanteile": {
+        "Blind": 6,
+        "Rot": 454,
+        "Grün": 456,
+        "Gelb (RG)": 342,
+        "Blau": 460,
+        "Magenta (RB)": 341,
+        "Cyan (GB)": 341,
+        "Weiß (RGB)": 0
+      },
+      "status": {
+        "Einzelbeobachtung": 1370,
+        "Übereinstimmung": 954,
+        "Konflikt (unaufgelöst)": 70
+      },
+      "simulationsvergleich": {
+        "korrekt": 2288,
+        "offen": 70,
+        "falsch": 36
+      },
+      "nachbarschaften": 7310
+    },
+    {
+      "marker": "M001",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 99.75,
+      "mehrfach_prozent": 42.667,
+      "farbanteile": {
+        "Blind": 6,
+        "Rot": 454,
+        "Grün": 456,
+        "Gelb (RG)": 342,
+        "Blau": 460,
+        "Magenta (RB)": 341,
+        "Cyan (GB)": 341,
+        "Weiß (RGB)": 0
+      },
+      "status": {
+        "Einzelbeobachtung": 1370,
+        "Übereinstimmung": 972,
+        "Konflikt (unaufgelöst)": 52
+      },
+      "simulationsvergleich": {
+        "korrekt": 2306,
+        "falsch": 36,
+        "offen": 52
+      },
+      "nachbarschaften": 7310
+    }
+  ]
+}

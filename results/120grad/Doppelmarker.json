@@ -1,0 +1,38 @@
+[
+  {
+    "marker": "M000",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 0.110112581,
+    "partner_lokal_gesetzt": 0.212658236,
+    "R_lokal_quittung": 0.550592557,
+    "quittiert": true
+  },
+  {
+    "marker": "M000",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 0.110112581,
+    "partner_lokal_gesetzt": 0.180538655,
+    "R_lokal_quittung": 0.436079654,
+    "quittiert": true
+  },
+  {
+    "marker": "M001",
+    "initiator": "R",
+    "partner": "G",
+    "R_lokal_gesetzt": 0.760112123,
+    "partner_lokal_gesetzt": 0.946080002,
+    "R_lokal_quittung": 1.101033506,
+    "quittiert": true
+  },
+  {
+    "marker": "M001",
+    "initiator": "R",
+    "partner": "B",
+    "R_lokal_gesetzt": 0.760112123,
+    "partner_lokal_gesetzt": 0.973513222,
+    "R_lokal_quittung": 1.290660281,
+    "quittiert": true
+  }
+]

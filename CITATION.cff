@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this research project and follow the Pulvermacher Open Research License (PORL) v1.0."
+title: "Plectative RGB Spatial Reconstruction"
+type: software
+authors:
+  - family-names: Pulvermacher
+    given-names: Destiny Rai-Ko
+    orcid: "https://orcid.org/0009-0003-9431-1001"
+version: 0.1.0
+date-released: 2026-12-17
+repository-code: "https://github.com/RaikoPulvermacher/Plectative-RGB-Spatial-Reconstruction"
+license-url: "https://github.com/RaikoPulvermacher/Plectative-RGB-Spatial-Reconstruction/blob/main/LICENSE"
+abstract: "Experimental prototype for local observer fusion with RGB provenance, a cyclic three-channel algebra and event markers. AI-assisted implementation and research documentation. Not a verified alternative physical theory."
+keywords:
+  - plectative numbers
+  - sensor fusion
+  - spatial reconstruction
+  - coordinate-free representation
+  - event markers
+  - information provenance

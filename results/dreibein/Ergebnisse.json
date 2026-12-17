@@ -1,0 +1,267 @@
+{
+  "aufbau": "dreibein",
+  "falschangaben_anteil_G": 0.08,
+  "zuordnung": {
+    "R": "ω",
+    "G": "▼",
+    "B": "+"
+  },
+  "tests": {
+    "zyklus": "bestanden",
+    "umgekehrte_Ankunftsreihenfolge": "bestanden",
+    "identische_Duplikate": "bestanden",
+    "fehlende_Markerquittung": "erkannt"
+  },
+  "paketankunft": [
+    "M000/B",
+    "M000/R",
+    "M000/G",
+    "M001/R",
+    "M001/B",
+    "M002/R",
+    "M002/B",
+    "M003/B",
+    "M002/G",
+    "M001/G",
+    "M004/R",
+    "M003/G",
+    "M004/B",
+    "M003/R",
+    "M005/G",
+    "M006/B",
+    "M004/G",
+    "M005/R",
+    "M007/B",
+    "M007/R",
+    "M005/B",
+    "M006/R",
+    "M006/G",
+    "M007/G"
+  ],
+  "markerstatistiken": [
+    {
+      "marker": "M000",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1033,
+        "Einzelbeobachtung": 940,
+        "Konflikt (unaufgelöst)": 50,
+        "Mehrheit (Abweichung erkannt)": 27
+      },
+      "simulationsvergleich": {
+        "korrekt": 1971,
+        "offen": 50,
+        "falsch": 29
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M001",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1047,
+        "Einzelbeobachtung": 940,
+        "Mehrheit (Abweichung erkannt)": 20,
+        "Konflikt (unaufgelöst)": 43
+      },
+      "simulationsvergleich": {
+        "korrekt": 1982,
+        "offen": 43,
+        "falsch": 25
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M002",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1047,
+        "Einzelbeobachtung": 940,
+        "Mehrheit (Abweichung erkannt)": 22,
+        "Konflikt (unaufgelöst)": 41
+      },
+      "simulationsvergleich": {
+        "korrekt": 1982,
+        "falsch": 27,
+        "offen": 41
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M003",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1042,
+        "Einzelbeobachtung": 940,
+        "Mehrheit (Abweichung erkannt)": 23,
+        "Konflikt (unaufgelöst)": 45
+      },
+      "simulationsvergleich": {
+        "korrekt": 1982,
+        "falsch": 23,
+        "offen": 45
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M004",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1057,
+        "Einzelbeobachtung": 940,
+        "Mehrheit (Abweichung erkannt)": 14,
+        "Konflikt (unaufgelöst)": 39
+      },
+      "simulationsvergleich": {
+        "korrekt": 1993,
+        "falsch": 18,
+        "offen": 39
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M005",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1056,
+        "Einzelbeobachtung": 940,
+        "Konflikt (unaufgelöst)": 36,
+        "Mehrheit (Abweichung erkannt)": 18
+      },
+      "simulationsvergleich": {
+        "korrekt": 1993,
+        "falsch": 21,
+        "offen": 36
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M006",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1036,
+        "Einzelbeobachtung": 940,
+        "Mehrheit (Abweichung erkannt)": 26,
+        "Konflikt (unaufgelöst)": 48
+      },
+      "simulationsvergleich": {
+        "korrekt": 1974,
+        "falsch": 28,
+        "offen": 48
+      },
+      "nachbarschaften": 6202
+    },
+    {
+      "marker": "M007",
+      "oberflaechenmerkmale": 2400,
+      "abdeckung_prozent": 85.417,
+      "mehrfach_prozent": 46.25,
+      "farbanteile": {
+        "Blind": 350,
+        "Rot": 314,
+        "Grün": 313,
+        "Gelb (RG)": 286,
+        "Blau": 313,
+        "Magenta (RB)": 285,
+        "Cyan (GB)": 284,
+        "Weiß (RGB)": 255
+      },
+      "status": {
+        "Übereinstimmung": 1044,
+        "Einzelbeobachtung": 940,
+        "Mehrheit (Abweichung erkannt)": 26,
+        "Konflikt (unaufgelöst)": 40
+      },
+      "simulationsvergleich": {
+        "korrekt": 1983,
+        "offen": 40,
+        "falsch": 27
+      },
+      "nachbarschaften": 6202
+    }
+  ]
+}

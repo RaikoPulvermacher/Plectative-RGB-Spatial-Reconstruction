@@ -1,0 +1,87 @@
+PLEKTATIV × RGB – experimentelle Simulation
+===========================================
+Konzept: Destiny Rai-Ko Pulvermacher, ORCID 0009-0003-9431-1001
+Python-Prototyp: ChatGPT, 17.12.2026
+
+START
+  python -m pip install numpy scipy matplotlib
+  python Plektativ_RGB_Mond.py --show
+  python Plektativ_RGB_Mond.py --output ergebnisse
+  python Plektativ_RGB_Mond.py --arrangement 120grad --output vergleich
+  python Plektativ_RGB_Mond.py --false-rate 0.3 --frames 10 --show
+
+Die Standardausführung erzeugt 8 zeitlich markierte Modellzustände mit
+2.400 Oberflächenmerkmalen. --show öffnet die drehbare Matplotlib-Ansicht
+mit einem Marker-Schieberegler. Der gespeicherte PNG zeigt M000.
+--false-rate 0.08 bedeutet: 8 % der Angaben des grünen Beobachters werden
+im Erwartungswert verfälscht. Die übrigen Beobachter geben in diesem Test
+korrekte Werte an. Das ist keine reale Lügenwahrscheinlichkeit.
+
+QUELLEN / ORIGINALREGEL
+  Pulvermacher, "Lokale Struktur von Raum, Gravitation, Zeit und Materie",
+  Gesamtausgabe 16.12.2026, insbesondere S. 12–14, 23, 31–32, 41–48.
+  Eingereichter MathBeast-Screenshot: (+4 ▼1) · ▼1 = ▼4 ω1.
+  Eingereichte Grafik "Plektative Raumdarstellung mit Mond.png".
+  https://pleccative.davep.dev/
+  https://vorpish.com/learn/pleccative-numbers
+  https://www.shovel.one/u/pleccative/w/pleccative/agreed-stipulations
+
+  Die recherchierten pleccativen Zahlensysteme sind nicht einheitlich.
+  Die im Screenshot sichtbare Multiplikation wird durch einen Dreierzyklus
+  implementiert: + = Identität; ▼² = ω; ▼ω = +; ω² = ▼.
+  Die letzten zwei Regeln sind die zyklische Vervollständigung.
+  B = +, G = ▼, R = ω (orangefarbener Ast des Screenshots als Rot).
+  Die alternative Stornierungsaddition aus der Internetdiskussion ist
+  nichtassoziativ. Sie würde bei der Datenfusion Informationen verlieren.
+  Daher wird ausdrücklich eine formale Erweiterung gewählt, die mehrere
+  unabhängige Terme bewahrt: (b,g,r). Addition zählt je Quelle;
+  Multiplikation faltet zyklisch (Indexsumme modulo 3).
+  Beispiel: (+4 ▼1) · ▼1 = ▼4 ω1 wird exakt getestet.
+  Die Summe B+G+R bleibt erhalten und ist der RGB-Zustand Weiß.
+  Die Multiplikation ist eine reversible Kanalumkodierung, keine
+  räumliche Drehung und kein neues physikalisches Gesetz.
+
+DATENKETTE
+  Die virtuelle Testwelt erzeugt einen Mond und drei Satelliten bei je 20
+  Mondradien. Ihre lokalen Kamerafelder sind idealisiert; Beleuchtung,
+  echte Optik, Verdeckung durch andere Objekte und Orbitaldynamik fehlen.
+  Oberflächenmerkmale haben künstliche eindeutige Kennungen, einen
+  Messwert und lokal sichtbare Nachbarschaften. Die Kennungen ersetzen
+  hier die noch nicht entwickelte reale Bildmerkmalszuordnung.
+  Die Szene sendet idealisierte identifizierbare Signalereignisse M000
+  usw. aus. Ausbreitungszeit wird nur im Testgenerator simuliert, die
+  lokale Absorption mit der frei laufenden lokalen Uhr datiert. Diese
+  Uhrenspuren sind anfangs synchronisiert; anschließend minimale Drift.
+  R setzt/protokolliert denselben Marker mit G und B per Quittung.
+  Die Quittungszeiten sind NICHT Empfangszeit der Strahlung.
+  Der Marker ist ein Ereignisbezug und kein Beweis globaler Gleichzeitigkeit.
+  Die Daten werden erst nach lokaler Speicherung versendet und kommen in
+  veränderter Reihenfolge an. C prüft die Quittung und vereint lokale
+  Datensätze nach Marker-ID und Merkmal. C korrigiert keine lokalen Zeiten.
+  Ein wiederholtes Paket zählt nicht doppelt. Der Vergleich mit den
+  simulierten Wahrheitswerten dient nur der Auswertung des Experiments.
+
+ERGEBNISDATEIEN
+  ergebnisse/ : Dreibein (drei unabhängige Richtungen)
+  vergleich/  : drei Beobachter im 120-Grad-Aufbau
+  Plektativ_RGB_Mond.png : Vorder-/Rückansicht, Farben der Informationsquellen,
+                           kein tatsächliches Mondfoto
+  Ergebnisse.json       : aggregierte Metriken und Ankunftsreihenfolge
+  Doppelmarker.json     : lokale Markerspuren und Rückquittungen
+  Lokale_Rohdaten.jsonl  : alle lokalen Aufzeichnungen und Nachbarschaften
+  Fusion.jsonl          : zusammengeführte Werte samt Herkunft und Konflikten
+  Nachbarschaften.jsonl : kombinierter Graph der beobachteten Merkmale
+
+GRENZEN UND PRÜFSTATUS
+  fuse() erhält keine XYZ-Positionen, Winkel, Abstände und keine
+  Koordinatenzeit. Es rekonstruiert eine topologische Information aus
+  Merkmalen, Quellen und Nachbarschaften, keine metrische 3D-Geometrie.
+  Die vorausgesetzte Geometrie im Testgenerator und Renderer bleibt
+  notwendig, um einen kontrollierten Vergleich mit der Wahrheit zu haben.
+  Die RGB-Farben stehen für Beobachterherkunft, nicht spektrale Lichtfarbe.
+  Eine dreikanalige formale Algebra ist kein Nachweis dreier Raumdimensionen.
+  Es läuft kein trainiertes KI-Modell; der Fusionskern ist ein deterministischer
+  Prototyp für die spätere KI-Eingabe. Die Arbeit enthält keine quantitative
+  Gleichung der gravitativen Impulsstreckung, deshalb wird dieser Effekt
+  nicht simuliert. Auch Ankunftsreihenfolgen der Inseln bzw. Rot- und
+  Blauverschiebung werden hier nicht physikalisch überprüft.
