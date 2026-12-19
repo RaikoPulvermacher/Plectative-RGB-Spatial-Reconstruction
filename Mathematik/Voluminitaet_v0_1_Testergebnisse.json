@@ -1,0 +1,548 @@
+{
+  "Version": "0.1 – symbolischer Prüf-Kern",
+  "Konzept": "Destiny Rai-Ko Pulvermacher",
+  "Grundmatrix": {
+    "Mikrokosmos": [
+      "Energie (E)",
+      "Tunnel-Effekt (T)",
+      "Information (I)"
+    ],
+    "Makrokosmos": [
+      "Zeit (Z)",
+      "Gravitation (G)",
+      "Materie (M)"
+    ],
+    "Mechanik": [
+      "Primlogik (P)",
+      "Fibonacci-Logik (F)",
+      "Raum (R)"
+    ]
+  },
+  "Grundsaetze": [
+    "Volumen primär; Geometrie als möglicher Spezialfall",
+    "Addition verbindet; Trennung ändert Zugehörigkeit",
+    "Die entfernte Existenz bleibt im Gesamtsystem erhalten",
+    "Beobachter ist Teil des Systems; Nullpunkt lokal",
+    "Plektative Marker +, ω, ▼ bleiben unterscheidbar",
+    "Fibonacci auf innerer Ebene; lokaler Prozess ist endlich",
+    "Primlogik auf äußerer Strukturebene",
+    "Energieerhaltung bei jeder zulässigen Zustandsänderung"
+  ],
+  "Implementierung": "ChatGPT; keine zusätzliche physikalische Bildungsregel",
+  "Ergebnis": {
+    "Tests": 26,
+    "Bestanden": 26,
+    "vollstaendige_Zugehoerigkeitszustaende": 52,
+    "Verbindungen": 160,
+    "Ruecktrennungen": 160,
+    "physikalische_Vorhersage": "UNBESTIMMT"
+  },
+  "Einzelpruefungen": [
+    {
+      "Pruefung": "Seil: drei tatsächlich getrennte Teilstrukturen",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "B bleibt außerhalb des lokalen Verbandes existent",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Wiedervereinigung erhält alle Herkunftsmarker",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Energiebilanz aller vier Zustände",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Doppelzählung bei Addition",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Vernichtung eines Markers bei Trennung",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Doppelte Herkunft bei Trennung",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Energieposten nicht still veränderbar",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Explizite Energieweitergabe ohne Korrektur",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Eigener lokaler Nullpunkt",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Zweiter eingebetteter lokaler Nullpunkt",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Kein außenstehender Beobachter",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Keine erfundene Position",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Drei Herkunftskanäle additiv erhalten",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Zusätzliche gleichartige Marker bleiben sichtbar",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Vorgegebene lokale Beobachtungen bleiben getrennt",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Fibonacci ausschließlich durch Addition",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Parität stimmt mit unabhängigem additiven Prüfer überein",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "U-U-G-Takt für alle 30 Teststufen",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Primprüfung als eigenständige additive Arithmetik",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Unterschiedliche Folgezustände aus gleicher Grundmatrix zulässig",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Vorgegebene erneute Addition zulässig",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Kollisionstest: Inventar und Energie erhalten",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Alle 52 Zugehörigkeitszustände ohne Duplikate erfasst",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Alle enumerierten Verbindungen und Rücktrennungen geprüft",
+      "bestanden": true
+    },
+    {
+      "Pruefung": "Fehlende physikalische Regeln blockieren Vorhersage statt Ergebnis zu erzwingen",
+      "bestanden": true
+    }
+  ],
+  "Seil_Testdaten": [
+    {
+      "Strukturen": {
+        "Seil": [
+          "A",
+          "B",
+          "C"
+        ],
+        "Beobachter": [
+          "O"
+        ]
+      },
+      "Anzahl_Strukturen": 2,
+      "Energieposten": {
+        "Seil": 10,
+        "Beobachter": 1
+      },
+      "Gesamtenergie_Testwert": 11,
+      "Historie": []
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "A": [
+          "A"
+        ],
+        "B": [
+          "B"
+        ],
+        "C": [
+          "C"
+        ]
+      },
+      "Anzahl_Strukturen": 4,
+      "Energieposten": {
+        "Beobachter": 1,
+        "A": 2,
+        "B": 3,
+        "C": 5
+      },
+      "Gesamtenergie_Testwert": 11,
+      "Historie": [
+        "Trennung Seil → A, B, C"
+      ]
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "B": [
+          "B"
+        ],
+        "Verbleibend": [
+          "A",
+          "C"
+        ]
+      },
+      "Anzahl_Strukturen": 3,
+      "Energieposten": {
+        "Beobachter": 1,
+        "B": 3,
+        "Verbleibend": 7
+      },
+      "Gesamtenergie_Testwert": 11,
+      "Historie": [
+        "Trennung Seil → A, B, C",
+        "Addition A + C → Verbleibend"
+      ]
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "Wiedervereint": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      "Anzahl_Strukturen": 2,
+      "Energieposten": {
+        "Beobachter": 1,
+        "Wiedervereint": 10
+      },
+      "Gesamtenergie_Testwert": 11,
+      "Historie": [
+        "Trennung Seil → A, B, C",
+        "Addition A + C → Verbleibend",
+        "Addition Verbleibend + B → Wiedervereint"
+      ]
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "B": [
+          "B"
+        ],
+        "Verbleibend": [
+          "A",
+          "C"
+        ]
+      },
+      "Anzahl_Strukturen": 3,
+      "Energieposten": {
+        "Beobachter": 1,
+        "B": 0,
+        "Verbleibend": 10
+      },
+      "Gesamtenergie_Testwert": 11,
+      "Historie": [
+        "Trennung Seil → A, B, C",
+        "Addition A + C → Verbleibend",
+        "Vorgegebener Energietransfer eB → A"
+      ]
+    }
+  ],
+  "Kollision_Testdaten": [
+    {
+      "Strukturen": {
+        "Grosser_Asteroid": [
+          "Kern",
+          "Split1",
+          "Split2"
+        ],
+        "Kleiner_Asteroid": [
+          "Staub1",
+          "Staub2"
+        ],
+        "Beobachter": [
+          "O"
+        ]
+      },
+      "Anzahl_Strukturen": 3,
+      "Energieposten": {
+        "Grosser_Asteroid": 11,
+        "Kleiner_Asteroid": 4,
+        "Beobachter": 1
+      },
+      "Gesamtenergie_Testwert": 16,
+      "Historie": []
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "Kontaktverband": [
+          "Kern",
+          "Split1",
+          "Split2",
+          "Staub1",
+          "Staub2"
+        ]
+      },
+      "Anzahl_Strukturen": 2,
+      "Energieposten": {
+        "Beobachter": 1,
+        "Kontaktverband": 15
+      },
+      "Gesamtenergie_Testwert": 16,
+      "Historie": [
+        "Addition Grosser_Asteroid + Kleiner_Asteroid → Kontaktverband"
+      ]
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "Kernverband": [
+          "Kern",
+          "Split1",
+          "Split2"
+        ],
+        "Truemmer": [
+          "Staub1",
+          "Staub2"
+        ]
+      },
+      "Anzahl_Strukturen": 3,
+      "Energieposten": {
+        "Beobachter": 1,
+        "Kernverband": 11,
+        "Truemmer": 4
+      },
+      "Gesamtenergie_Testwert": 16,
+      "Historie": [
+        "Addition Grosser_Asteroid + Kleiner_Asteroid → Kontaktverband",
+        "Trennung Kontaktverband → Kernverband, Truemmer"
+      ]
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "Kernverband": [
+          "Kern",
+          "Staub1"
+        ],
+        "Fragment": [
+          "Split1",
+          "Staub2"
+        ],
+        "Einzelfragment": [
+          "Split2"
+        ]
+      },
+      "Anzahl_Strukturen": 4,
+      "Energieposten": {
+        "Beobachter": 1,
+        "Kernverband": 11,
+        "Fragment": 3,
+        "Einzelfragment": 1
+      },
+      "Gesamtenergie_Testwert": 16,
+      "Historie": [
+        "Addition Grosser_Asteroid + Kleiner_Asteroid → Kontaktverband",
+        "Trennung Kontaktverband → Kernverband, Fragment, Einzelfragment"
+      ]
+    },
+    {
+      "Strukturen": {
+        "Beobachter": [
+          "O"
+        ],
+        "Einzelfragment": [
+          "Split2"
+        ],
+        "Neuorganisation": [
+          "Kern",
+          "Split1",
+          "Staub1",
+          "Staub2"
+        ]
+      },
+      "Anzahl_Strukturen": 3,
+      "Energieposten": {
+        "Beobachter": 1,
+        "Einzelfragment": 1,
+        "Neuorganisation": 14
+      },
+      "Gesamtenergie_Testwert": 16,
+      "Historie": [
+        "Addition Grosser_Asteroid + Kleiner_Asteroid → Kontaktverband",
+        "Trennung Kontaktverband → Kernverband, Fragment, Einzelfragment",
+        "Addition Kernverband + Fragment → Neuorganisation"
+      ]
+    }
+  ],
+  "Plektative_Testangabe": [
+    2,
+    1,
+    5
+  ],
+  "Fibonacci_30_Stufen": [
+    1,
+    1,
+    2,
+    3,
+    5,
+    8,
+    13,
+    21,
+    34,
+    55,
+    89,
+    144,
+    233,
+    377,
+    610,
+    987,
+    1597,
+    2584,
+    4181,
+    6765,
+    10946,
+    17711,
+    28657,
+    46368,
+    75025,
+    121393,
+    196418,
+    317811,
+    514229,
+    832040
+  ],
+  "UUG": [
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G",
+    "U",
+    "U",
+    "G"
+  ],
+  "Prim_Arithmetik_getrennt_von_Aussenstruktur": [
+    {
+      "zahl": 1,
+      "prim": false,
+      "grund": "Ursprungseinheit, keine Primzahl im üblichen Sinn"
+    },
+    {
+      "zahl": 2,
+      "prim": true
+    },
+    {
+      "zahl": 3,
+      "prim": true
+    },
+    {
+      "zahl": 4,
+      "prim": false,
+      "gleich grosse additive Gruppen": [
+        2,
+        2
+      ]
+    },
+    {
+      "zahl": 5,
+      "prim": true
+    },
+    {
+      "zahl": 8,
+      "prim": false,
+      "gleich grosse additive Gruppen": [
+        2,
+        4
+      ]
+    },
+    {
+      "zahl": 11,
+      "prim": true
+    },
+    {
+      "zahl": 13,
+      "prim": true
+    },
+    {
+      "zahl": 21,
+      "prim": false,
+      "gleich grosse additive Gruppen": [
+        3,
+        7
+      ]
+    },
+    {
+      "zahl": 34,
+      "prim": false,
+      "gleich grosse additive Gruppen": [
+        2,
+        17
+      ]
+    },
+    {
+      "zahl": 37,
+      "prim": true
+    },
+    {
+      "zahl": 89,
+      "prim": true
+    }
+  ],
+  "fehlende_Bildungsregeln": [
+    "Wirk-/Übergangsregel: wie E, T, I lokale materielle Veränderungen bewirken",
+    "Teilchenebene: welche materiellen Einheiten sich nach der Fibonacci-Regel verbinden",
+    "Lokale Abbruchbedingung: wann die endliche Fibonacci-Struktur abgeschlossen ist",
+    "Primlogik: welche konkrete äußere Struktureigenschaft P bezeichnet",
+    "Kopplung von F, P und R; keine Ableitung einer sichtbaren Form vorgegeben",
+    "Plektative physische Ortsbeziehungen und Transformation zwischen Beobachtern",
+    "Dynamische Regel für Energieübertragung, Verdichtung und gravitative Wechselwirkung"
+  ],
+  "Hinweis": "Alle Werte und Ereignisse sind Testvorgaben. Erhaltene Buchungsidentitäten beweisen weder eine reale Energieerhaltung noch physische oder geometrische Gesetze."
+}
